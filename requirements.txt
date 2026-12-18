@@ -1,0 +1,12 @@
+# 100% free, open-source Python 3.12 dependencies for D:\JARVIS
+PyQt6>=6.7.0
+websockets>=13.1,<15.0
+google-genai>=1.0.0
+groq>=0.13.0
+pywinauto>=0.6.8
+uiautomation>=2.0.20
+pywin32>=308
+pyperclip>=1.9.0
+pynput>=1.7.7
+sounddevice>=0.5.1
+numpy>=2.1.0
